@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>SignUP</title>
+            <link rel="icon" href="lost items/CampusFindLogo.jpeg">
+            <style>
+                body {
+                        font-family: Arial, sans-serif;
+                        background-color: #FFF0F5;
+                        margin: 0;
+                        padding: 0;
+                        }
+
+                    h1 {
+                        text-align: center;
+                        color: #3A071F;
+                        margin-top: 50px;
+                        }
+
+                    form {
+                        background-color: #E2A6BA;
+                        width: 350px;
+                        margin: 30px auto;
+                        padding: 30px;
+                        border-radius: 15px;
+                        box-shadow: 0 4px 10px rgba(58, 7, 31, 0.2);
+                        }
+
+                    label {
+                        display: block;
+                        color: #3A071F;
+                        margin-bottom: 8px;
+                        font-weight: bold;
+                        }
+
+                    input {
+                        width: 100%;
+                        padding: 10px;
+                        margin-bottom: 20px;
+                        border: 1px solid #B65A7C;
+                        border-radius: 6px;
+                        box-sizing: border-box;
+                        }
+
+                    input:focus {
+                        outline: 2px solid #6F1F3B;
+                        }
+
+                    button {
+                        width: 100%;
+                        padding: 12px;
+                        background-color: #3A071F;
+                        color: #FFF0F5;
+                        border: none;
+                        border-radius: 6px;
+                        cursor: pointer;
+                        font-size: 16px;
+                        }
+
+                    button:hover {
+                        background-color: #6F1F3B;
+                        }
+            </style>
+            <script src="mainscriot.js" defer></script>
+        </head>
+        <body>
+            <h1>Sign UP</h1>
+            <form id="signupForm">
+                <input type="text" name="firstName" placeholder="First Name">
+                <input type="text" name="lastName" placeholder="Last Name">
+                <input type="email" id="emailSign" name="Email" placeholder="***@**.com" required>
+                <input type="password" id="passwordSign" name="Password" placeholder="**********" maxlength="10" required>
+                <button type="submit">Sign Up</button><br><br>
+                <a href="LoginPage.html"><button type="button">Login</button></a> 
+            </form>
+        </body>
+    </html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Details</title><!--this page will coded in JS soon-->
+        <link rel="stylesheet" href="mainstyle.css">
+        <script src="mainscriot.js" defer></script>
+        <link rel="icon" href="lost items/CampusFindLogo.jpeg">
+        <style>
+            body {
+                background-color: #6e6276;
+                color: #edd9b8;
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 30px;
+                }
+
+            h2 {
+                text-align: center;
+                color: #edd9b8;
+                margin-bottom: 25px;
+                }
+
+            fieldset {
+                background-color: #272c44;
+                border: 2px solid #ae8c86;
+                border-radius: 12px;
+                max-width: 750px;
+                margin: auto;
+                padding: 25px;
+                }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+                }
+
+            th, td {
+                border: 1px solid #ae8c86;
+                padding: 12px;
+                text-align: left;
+                }
+
+            th {
+                background-color: #ae8c86;
+                color: white;
+                }
+
+            td {
+                color: #edd9b8;
+                background-color: #44465e;
+                }
+
+            select, input {
+                background-color: #edd9b8;
+                color: #272c44;
+                border: 1px solid #ae8c86;
+                border-radius: 5px;
+                padding: 7px;
+                max-width: 100%;
+                }
+
+            button {
+                background-color: #ae8c86;
+                color: white;
+                border: 1px solid #edd9b8;
+                border-radius: 6px;
+                padding: 10px 20px;
+                cursor: pointer;
+                font-weight: bold;
+                }
+
+            button:hover {
+                background-color: #6e6276;
+                }
+
+            img {
+                width: 150px;
+                height: 150px;
+                object-fit: cover;
+                border: 2px solid #ae8c86;
+                border-radius: 8px;
+                }
+
+            nav ul {
+                list-style: none;
+                padding: 0;
+                text-align: center;
+                }
+        </style>
+    </head>
+    <body>
+        <h2>Item details</h2>
+        <fieldset>
+            <table>
+                <nav>
+                    <ul>
+                        <li><img src="" alt="photo area"></li>
+                        <li>item name and status</li>
+                    </ul>
+                    <table>
+                        <tr>
+                            <th>information table</th>
+                        </tr>
+                        <tr>
+                            <td>
+                                <label>Category:</label>
+                                <select>
+                                    <option value="phone">Phone</option>
+                                    <option value="keys">Keys</option>
+                                    <option value="wallet">wallet</option>
+                                    <option value="bag">Bags</option>
+                                </select>
+                            </td>
+                            <td>
+                                <label>location:</label>
+                                <select>
+                                    <option value="stdaffairdep">Student Affair Deparrtment</option>
+                                    <option value="security">Security Desk</option>
+                                </select>
+                            </td>
+                            <td>
+                                <label>date</label>
+                                <input type="date">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button id="thisIsMine">this is mine.</button>
+                            </td>
+                        </tr>
+                    </table>
+                </nav>
+            </table>
+            <table>
+                <tr>
+                    <th>Item Name</th>
+                    <td id="detailName">info</td>
+                </tr>
+                <tr>
+                    <th>Item Status</th>
+                    <td id="detailStatus">info</td>
+                </tr>
+                <tr>
+                    <th>Item category</th>
+                    <td id="detailCategory">info</td>
+                </tr>
+                <tr>
+                    <th>Item location</th>
+                    <td id="detailLocation">info</td>
+                </tr>
+                <tr>
+                    <th>Item date</th>
+                    <td id="detailDate">info</td>
+                </tr>
+                <tr>
+                    <th>Item description</th>
+                    <td id="detailDescription">info</td>
+                </tr>
+            </table>
+        </fieldset>
+    </body>
+</html>

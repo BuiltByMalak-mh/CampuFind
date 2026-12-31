@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Lost Items!</title>
+        <link rel="stylesheet" href="mainstyle.css">
+        <script src="mainscriot.js" defer></script>
+        <link rel="icon" href="lost items/CampusFindLogo.jpeg">
+        <style>
+            #categoryfilter{
+                padding-right: 20px;
+                padding-left: 2px;
+            }
+            #apply{
+                background-color: #ae8c86;
+                margin-left: 10px;
+                border: 1px solid #44465e;
+                border-radius: 2px;
+                color: white;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            }
+            body{
+                background-color: #6e6276;
+            }
+            .footerlost{
+                color: #edd9b8;
+                padding-left: 10px;
+                
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Lost Items</h1>
+        <nav>
+            <a style="color: #edd9b8;" href="BIT 381/home page.html">Go Back to Home Page</a>
+        </nav><br>
+        <fieldset><input type="text" placeholder="searched.." ></fieldset><br>
+        <form>
+            <label for="categoryfilter">Category:</label>
+            <select id="categoryfilter">
+                <option value="phone">Phone</option>
+                <option value="keys">Keys</option>
+                <option value="wallet">Wallet</option>
+                <option value="bag">Bags</option>
+            </select>
+            <label style="padding-left: 10px;"  for="locationFilter">Location:</label>
+            <select id="locationFilter">
+                <option value="stdaffairdep">Student Affair Deparrtment</option>
+                <option value="security">Security Desk</option>
+                
+            </select>
+            <input type="button" id="apply" value="Apply">
+            <br><br>
+            <fieldset>
+                <label></label>
+                <input type="image" value="placeholderforimage"readonly>
+                <label></label><br><br>
+                <input type="date"readonly>
+                <label></label><br><br>
+                <input type="text" value="placeholdername"readonly>
+                <label></label><br><br>
+                <input type="text" value="placeholderlocation"readonly>
+                <label></label><br><br>
+                <input type="text" value="placeholderdetails"><br><br>
+                <button><a href="BIT 381/found page.html">Claim Item</a></button>
+            </fieldset>
+            <br><br>
+            <fieldset>
+                <label></label>
+                <input type="image" value="placeholderforimage"readonly>
+                <label></label><br><br>
+                <input type="date"readonly>
+                <label></label><br><br>
+                <input type="text" value="placeholdername"readonly>
+                <label></label><br><br>
+                <input type="text" value="placeholderlocation"readonly>
+                <label></label><br><br>
+                <input type="text" value="placeholderdetails"><br><br>
+                <button><a href="BIT 381/found page.html">Claim Item</a></button>
+            </fieldset><br>
+            <footer style="background-color: #272c44;">
+                <table>
+                    <th>
+                        <ul>
+                            <li><a href="BIT 381/found page.html" class="footerlost">Found Items</a></li>
+                        </ul>
+                        
+                    </th>
+                    <th>
+                        <ul>
+                            <li><a href="BIT 381/report page.html" class="footerlost">Report Items</a></li>
+                        </ul>
+                    </th>
+                    <th>
+                        <ul>
+                            <li><a href="BIT 381/FAQ.html" class="footerlost">FAQ</a></li>
+                        </ul>
+                    </th>
+                </table>
+            </footer>
+        </form>
+    </body>
+</html>

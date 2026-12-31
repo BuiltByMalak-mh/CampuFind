@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Campus Find</title>
+        <link rel="stylesheet" href="mainstyle.css">
+        <script src="mainscriot.js" defer></script>
+        <link rel="icon" href="lost items/CampusFindLogo.jpeg">
+        <style>
+            table{
+                padding: 6px;
+            }
+            th{
+                padding-right: 20px;
+                padding-left: 10px;
+            }
+            #phone{
+                width: 240px;
+                border-radius: 2px;
+                padding: 30px;
+                
+            }
+            #keys{
+                width: 240px;
+                border-radius: 2px;
+                padding: 30px;
+            }
+            #wallet{
+                width: 240px;
+                border-radius: 2px;
+                padding: 30px;
+                
+            }
+            body{
+                background-color: #44465e;
+                background-blend-mode: lighten;
+            }
+            .navHome{
+                color: #edd9ba;
+                
+            }
+        </style>
+    </head>
+    <body>
+        
+        <h1 style="color: #edd9b8;">Campus Find</h1>
+        <p style="background-image: linear-gradient(rgba(113, 120, 156, 0.8),rgba(120, 126, 155, 0.5)) ,url('../lost items/universityBackground.webp');
+            padding: 60px 30px; background-repeat: no-repeat; background-position: center; text-align: center;border-radius: 10px;
+                background-size: 100% 100%;"><em>Welcome to CampusFind, a small website made to report and find your lost items around Campus
+            <br>
+            with CampusFind you can easily report about an item that you lost and somebody out there can report it and provide <br>
+            where they found, all in one space!</em>
+        </p>
+        <table style="border: 1px solid black;">
+            <tr>
+                <th><a href="BIT 381/home page.html" class="navHome">Home</a></th>
+                <th><a href="BIT 381/lost page.html" class="navHome">Lost Items</a></th>
+                <th><a href="BIT 381/found page.html" class="navHome">Found Items</a></th>
+                <th><a href="BIT 381/report page.html" class="navHome">Report</a></th>
+                <th><a href="BIT 381/FAQ.html" class="navHome">FAQ</a></th>
+                <th><a href="BIT 381/LoginPage.html" class="navHome">Login</a></th>
+                <th><a href="BIT 381/SignUp.html" class="navHome">SignUP</a></th>
+                <th><a href="BIT 381/Account.html">My Account</a></th>
+            </tr>
+            <!-- <form>
+                <input type="text" placeholder="Search.." name="search">
+                <button type="submit"></button>
+            </form> -->
+            
+            <tr>
+                <form id="homeSearchForm">
+                <input type="search" placeholder="Search..." name="search" id="search">
+                <button type="submit" id="searchbutton">Search</button>
+                </form>
+            </tr>
+        </table>
+        <p style="font-size: large; background-color: #272c44; border-radius: 5px; text-align: center;color: #edd9b8;"><strong>Latest Reports:</strong></p><br>
+        <img src="lost items/Forget smartphone on car sit, lost smart phone stock photography.jpeg" id="phone" alt="lost smartphone">
+        <p style="font-family:sans-serif;">
+            A lost smartphone, found at a bench then taken to the student affair department to be collected.
+        </p>
+        <hr>
+        <img src="lost items/Lost & found.jpeg"id="keys" alt="lost keys">
+        <p style="font-family:sans-serif;">
+            Lost pair of keys found in a lecture hall and then handed to the security desk in the building.
+        </p>
+        <hr>
+        <img src="lost items/download (44).jpeg" id="wallet" alt="lost wallet">
+        <p style="font-family:sans-serif;">
+            Lost wallet found in the cafeteria near the IT building and taken to the security desk near the building.
+        </p>
+        <hr>
+        <form>
+            <a href="BIT 381/report page.html"><input type="button" value="Report an item" id="reportbutton"></a>
+            
+
+        </form>
+        <hr>
+        <footer style="font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+            Student Affair note goes here
+        </footer>
+    </body>
+</html>

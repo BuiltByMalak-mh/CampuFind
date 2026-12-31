@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Report</title>
+        <link rel="stylesheet" href="mainstyle.css">
+        <script src="mainscriot.js" defer></script>
+        <link rel="icon" href="lost items/CampusFindLogo.jpeg">
+        <style>
+            body{
+                background-color: #edd9b8;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 style="color: darkslateblue;">Reports</h1>
+        <h3>short instruction</h3>
+        <a href="BIT 381/home page.html" id="backtohome">Back to Home Page</a>
+        <form id="reportform">
+            <input type="radio" name="lostandfound" value="lost" id="lost">
+            <label for="lost">Lost</label><br>
+            <input type="radio" name="lostandfound" value="found" id="found">
+            <label for="found">Found</label><br><br>
+            <label>Enter Item Name:</label>
+            <input type="text" placeholder="item name.."><br><br>
+            <label>Category:</label>
+            <select required>
+                <option value="phone">Phone</option>
+                <option value="keys">Keys</option>
+                <option value="wallet">Wallet</option>
+                <option value="bag">Bags</option>
+            </select>
+            <label>Location:</label>
+            <select required>
+                <option value="stdaffairdep">Student Affair Deparrtment</option>
+                <option value="security">Security Desk</option>
+            </select><br><br>
+            <label>Date:</label>
+            <input type="date" required><br><br>
+            <label>Description:</label>
+            <input type="text" placeholder="Description text area" required><br><br>
+            <label>Phone number:</label>
+            <input type="tel" required>
+            <!--<input type="text"> check which type to upload the file/image-->
+            <br><br>
+            <input type="submit">
+            <p>privacy note</p>
+        </form>
+    </body>
+</html>
